@@ -230,6 +230,40 @@ body {
   min-height: auto;
 }
 
+.home-hero-layout {
+  display: grid;
+  gap: 3rem;
+}
+
+@media (min-width: 1081px) {
+  .home-hero-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: clamp(2rem, 4vw, 5rem);
+    align-items: start;
+  }
+
+  .home-hero-intro {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .home-hero-map,
+  .home-hero-map .matrix-map {
+    display: contents;
+  }
+
+  .home-hero-map .matrix-map__copy {
+    grid-column: 2;
+    grid-row: 1;
+    grid-template-columns: 1fr;
+  }
+
+  .home-hero-map .matrix-map__stage {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
+
 .matrix-map--compact {
   grid-template-columns: 1fr;
   min-height: auto;
@@ -271,7 +305,7 @@ body {
 }
 
 .matrix-map__summary {
-  margin-top: 1.8rem;
+  margin-top: 1rem;
   max-width: 28rem;
   color: #cbd5e1;
   font-size: 0.96rem;
@@ -549,24 +583,22 @@ body {
     0 0 44px rgba(14, 165, 233, 0.24);
 }
 
-.matrix-map__axis {
+.matrix-map__connections {
   position: absolute;
-  left: 10%;
-  right: 10%;
-  top: 50%;
-  height: 2px;
-  background: linear-gradient(90deg, transparent, rgba(35, 217, 241, 0.9), transparent);
-  box-shadow: 0 0 18px rgba(35, 217, 241, 0.75);
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
 }
 
-.matrix-map__axis--vertical {
-  left: 50%;
-  right: auto;
-  top: 10%;
-  bottom: 10%;
-  width: 2px;
-  height: auto;
-  background: linear-gradient(180deg, transparent, rgba(47, 140, 255, 0.78), transparent);
+.matrix-map__connections path {
+  fill: none;
+  stroke: rgba(56, 189, 248, 0.6);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 7px rgba(34, 211, 238, 0.7));
 }
 
 .matrix-map__center,
@@ -705,32 +737,32 @@ body {
 }
 
 .matrix-engine--1 {
-  left: 34%;
+  left: 22%;
   top: 4%;
 }
 
 .matrix-engine--2 {
-  right: 8%;
-  top: 7%;
+  right: 22%;
+  top: 4%;
 }
 
 .matrix-engine--3 {
   right: 4%;
-  top: 36%;
+  top: 38%;
 }
 
 .matrix-engine--4 {
   left: 4%;
-  top: 36%;
+  top: 38%;
 }
 
 .matrix-engine--5 {
-  left: 29%;
+  left: 22%;
   bottom: 4%;
 }
 
 .matrix-engine--6 {
-  right: 18%;
+  right: 22%;
   bottom: 4%;
 }
 
@@ -788,7 +820,7 @@ body {
   }
 
   .matrix-map__rings,
-  .matrix-map__axis,
+  .matrix-map__connections,
   .matrix-map__center {
     display: none;
   }

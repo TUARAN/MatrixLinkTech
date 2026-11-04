@@ -3,21 +3,20 @@ import { matrixEngines, matrixPrinciples } from "../data/site";
 
 type MatrixStrategyMapProps = {
   compact?: boolean;
+  showSummary?: boolean;
 };
 
-export function MatrixStrategyMap({ compact = false }: MatrixStrategyMapProps) {
+export function MatrixStrategyMap({ compact = false, showSummary = true }: MatrixStrategyMapProps) {
   return (
     <div className={compact ? "matrix-map matrix-map--compact" : "matrix-map"}>
-      <div className="matrix-map__copy">
+      <div id={compact ? undefined : "matrix"} className="matrix-map__copy anchor-section">
         <div className="matrix-map__intro">
           <p className="matrix-kicker">ToX Strategy Map</p>
-          <h2>
-            矩联内容与产品矩阵
-            <span>One Brand · Multiple Growth Engines</span>
-          </h2>
-          <p className="matrix-map__summary">
-            一个品牌，六大引擎。以内容为连接，以产品为载体，构建全球化、智能化的个人品牌生态系统。
-          </p>
+          {showSummary && (
+            <p className="matrix-map__summary">
+              一个品牌，六大引擎。以内容为连接，以产品为载体，构建全球化、智能化的个人品牌生态系统。
+            </p>
+          )}
         </div>
         <div className="matrix-principles">
           {matrixPrinciples.map((item) => (
@@ -41,8 +40,9 @@ export function MatrixStrategyMap({ compact = false }: MatrixStrategyMapProps) {
 
       <div className="matrix-map__stage" aria-label="MatrixLinkTech 六大增长引擎">
         <div className="matrix-map__rings" />
-        <div className="matrix-map__axis matrix-map__axis--horizontal" />
-        <div className="matrix-map__axis matrix-map__axis--vertical" />
+        <svg className="matrix-map__connections" viewBox="0 0 1000 650" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M500 325 L315 120 M500 325 L755 130 M500 325 L855 330 M500 325 L145 330 M500 325 L315 540 M500 325 L755 540" />
+        </svg>
         <div className="matrix-map__center">
           <div className="matrix-mark">M</div>
           <strong>矩联科技</strong>

@@ -190,8 +190,8 @@ export function HomePage() {
   return (
     <main className="flex-1 bg-transparent">
       <section id="home" className="anchor-section border-b border-white/8 bg-slate-950/35">
-        <div className="container-main grid gap-10 py-16 sm:py-20 lg:grid-cols-[minmax(0,1.15fr)_minmax(320px,0.85fr)] lg:items-center">
-          <div className="space-y-7">
+        <div className="container-main home-hero-layout py-12 sm:py-16">
+          <div className="home-hero-intro space-y-7">
             <div className="badge-soft">
               <span className="contact-indicator mr-2" />
               {company.name}
@@ -225,67 +225,14 @@ export function HomePage() {
               </h1>
               <div className="h-px w-28 bg-gradient-to-r from-rose-400 via-cyan-400 to-transparent" />
               <p className="max-w-2xl text-base leading-8 text-slate-300">
-                MatrixLinkTech 是技术内容、创作者网络与 AI 工作流的长期建设者，运营面向开发者和技术创作者的真实项目。
+                一个品牌，六大引擎。以内容为连接，以产品为载体，构建全球化、智能化的个人品牌生态系统。
               </p>
-            </div>
-            <div className="flex flex-wrap gap-3">
-              <a
-                href="#projects"
-                className="focus-ring inline-flex items-center justify-center rounded-full bg-cyan-400 px-5 py-3 text-sm font-semibold text-slate-950 shadow-[0_18px_45px_rgba(34,211,238,0.32)] transition hover:-translate-y-0.5 hover:bg-cyan-300"
-              >
-                查看真实项目
-              </a>
-              <a
-                href="#contact"
-                className="focus-ring inline-flex items-center justify-center rounded-full border border-white/10 bg-white/5 px-5 py-3 text-sm font-medium text-slate-100 transition hover:-translate-y-0.5 hover:border-cyan-400/40 hover:bg-cyan-400/10"
-              >
-                合作咨询
-              </a>
-              <a
-                href={company.relatedContentUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="focus-ring inline-flex items-center justify-center rounded-full border border-white/10 bg-white/5 px-5 py-3 text-sm font-medium text-slate-100 transition hover:-translate-y-0.5 hover:border-slate-400/40 hover:bg-white/10"
-              >
-                阅读 2aran.com
-              </a>
             </div>
           </div>
 
-          <aside className="glass-card p-5 sm:p-6">
-            <div className="text-xs font-medium uppercase tracking-[0.2em] text-slate-500">
-              Current Focus
-            </div>
-            <div className="mt-5 space-y-4">
-              {liveProjects.map((project) => (
-                <a
-                  key={project.title}
-                  href={project.url}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="block rounded-xl border border-white/10 bg-white/[0.03] p-4 transition hover:border-cyan-400/40 hover:bg-cyan-400/5"
-                >
-                  <div className="flex items-center justify-between gap-3">
-                    <h2 className="text-base font-semibold text-slate-50">
-                      {project.title}
-                    </h2>
-                    <span className="rounded-full border border-emerald-400/20 bg-emerald-400/10 px-2.5 py-1 text-[10px] font-medium uppercase tracking-[0.14em] text-emerald-300">
-                      Live
-                    </span>
-                  </div>
-                  <p className="mt-2 text-sm leading-6 text-slate-300">
-                    {project.description}
-                  </p>
-                </a>
-              ))}
-            </div>
-          </aside>
-        </div>
-      </section>
-
-      <section id="matrix" className="anchor-section section">
-        <div className="container-matrix">
-          <MatrixStrategyMap />
+          <div className="home-hero-map">
+            <MatrixStrategyMap showSummary={false} />
+          </div>
         </div>
       </section>
 
@@ -294,7 +241,7 @@ export function HomePage() {
           <SectionHeader
             eyebrow="项目 · 真实进度"
             title="已上线的可直接访问，孵化中的同步研发记录"
-            description="项目入口集中在这一屏内，不再拆成独立页面。已上线项目给出独立站点入口，孵化中方向标注明确，并引导到 2aran.com 查看相关思考。"
+            description="博主联盟与前端周刊已上线，可直接了解内容与合作方式。AI 工具与内容自动化仍在孵化，相关思考和实验记录持续发布在 2aran.com。"
           />
 
           {liveProjects.length > 0 && (
@@ -350,7 +297,7 @@ export function HomePage() {
           <SectionHeader
             eyebrow="动态 · 内容矩阵"
             title="内容更新优先回到真实来源"
-            description="这里不二次搬运站外内容，而是把 MatrixLinkTech 实际维护的内容入口集中起来，标注各自的更新节奏，方便订阅与跟进。"
+            description="关注 2aran.com、前端周刊和博主联盟的最新内容，了解技术实践、创作者合作与 AI 工作流的进展。"
           />
 
           {highlight && (
@@ -471,7 +418,7 @@ export function HomePage() {
           </div>
 
           <div
-            className="neon-panel space-y-4 p-5 text-sm text-slate-300"
+            className="neon-panel self-end space-y-4 p-5 text-sm text-slate-300"
             style={{ "--panel-color": matrixEngines[2].color } as CSSProperties}
           >
             <div>

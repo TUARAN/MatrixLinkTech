@@ -40,13 +40,13 @@ export function Footer() {
             <div className="flex flex-wrap items-center gap-3">
               <span className="text-slate-500">联系方式</span>
               <a
-                href="mailto:hello@matrixlink.tech"
+                href="mailto:tuaran666@gmail.com"
                 className="hover:text-slate-200"
               >
                 邮箱
               </a>
               <a
-                href="https://github.com/matrixlinktech"
+                href="https://github.com/TUARAN"
                 target="_blank"
                 rel="noreferrer"
                 className="hover:text-slate-200"

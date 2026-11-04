@@ -25,7 +25,7 @@ const organizationSchema = {
   alternateName: ["矩联科技", "广州矩联科技"],
   url: SITE_URL,
   logo: DEFAULT_IMAGE,
-  email: "hello@matrixlink.tech",
+  email: "tuaran666@gmail.com",
   identifier: "91440106MAK565BF7N",
   address: {
     "@type": "PostalAddress",
@@ -35,7 +35,7 @@ const organizationSchema = {
     streetAddress: "广州市天河区中山大道建中路5号3A03房W45室"
   },
   sameAs: [
-    "https://github.com/matrixlinktech",
+    "https://github.com/TUARAN",
     "https://2aran.com",
     "https://blogger-alliance.cn/",
     "https://frontendweekly.cn/"

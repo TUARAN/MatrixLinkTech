@@ -4,11 +4,11 @@ export const company = {
   slogan: "矩阵联合 科创技联 传播技术 相信价值",
   creditCode: "91440106MAK565BF7N",
   address: "广州市天河区中山大道建中路5号3A03房W45室",
-  email: "hello@matrixlink.tech",
+  email: "tuaran666@gmail.com",
   wechat: "atar24",
   siteUrl: "https://matrixlink.tech",
   relatedContentUrl: "https://2aran.com",
-  githubUrl: "https://github.com/matrixlinktech"
+  githubUrl: "https://github.com/TUARAN"
 };
 
 export type ProjectStatus = "live" | "incubating";
@@ -115,7 +115,7 @@ export const matrixEngines: MatrixEngine[] = [
   {
     code: "06",
     title: "ToS",
-    subtitle: "数字员工 + 上班",
+    subtitle: "数字员工 + 智能协作",
     label: "Enterprise AI",
     description: "围绕真实工作流建设 AI 数字员工、自动化流程和企业智能化能力。",
     signals: ["AI 智能体", "自动化流程", "企业智能化"],

@@ -28,7 +28,7 @@ export function UpdatesPage() {
             内容更新优先回到真实来源
           </h1>
           <p className="text-sm leading-7 text-slate-300 sm:text-base">
-            这里不二次搬运站外内容，而是把 MatrixLinkTech 实际维护的内容入口集中起来，标注各自的更新节奏，方便订阅与跟进。
+            关注 2aran.com、前端周刊和博主联盟的最新内容，了解技术实践、创作者合作与 AI 工作流的进展。
           </p>
         </div>
       </section>
