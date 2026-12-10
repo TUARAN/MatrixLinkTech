@@ -62,7 +62,7 @@ export function Footer() {
                 博主联盟
               </a>
               <a
-                href="https://frontendweekly.cn/"
+                href="https://weekly.2aran.com/"
                 target="_blank"
                 rel="noreferrer"
                 className="hover:text-slate-200"
