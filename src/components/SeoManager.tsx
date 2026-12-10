@@ -38,7 +38,7 @@ const organizationSchema = {
     "https://github.com/TUARAN",
     "https://2aran.com",
     "https://blogger-alliance.cn/",
-    "https://frontendweekly.cn/"
+    "https://weekly.2aran.com/"
   ]
 };
 

@@ -38,7 +38,7 @@ export const projects: Project[] = [
     title: "前端周刊",
     label: "Frontend Weekly",
     status: "live",
-    url: "https://frontendweekly.cn/",
+    url: "https://weekly.2aran.com/",
     audience: "前端工程师、全栈开发者、AI 应用开发者",
     description:
       "围绕前端技术、工程实践、AI 工具和开发者生态的内容项目。",
@@ -175,8 +175,8 @@ export const updates: UpdateItem[] = [
   },
   {
     title: "前端周刊",
-    source: "frontendweekly.cn",
-    url: "https://frontendweekly.cn/",
+    source: "weekly.2aran.com",
+    url: "https://weekly.2aran.com/",
     description:
       "围绕前端、AI 开发和工程效率的精选内容与周刊更新。",
     cadence: "weekly"
